@@ -1,0 +1,10 @@
+{
+  "name": "Sunpower Renewables AI Energy Advisor",
+  "description": "Official AI Energy Advisor for Sunpower Renewables to recommend solar & energy storage systems and auto-populate enquiry forms.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
